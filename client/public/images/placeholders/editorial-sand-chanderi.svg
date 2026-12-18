@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F1E7"/>
+      <stop offset="100%" stop-color="#E3D7C7"/>
+    </linearGradient>
+    <linearGradient id="silk" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#DECDB8"/>
+      <stop offset="55%" stop-color="#CBB59B"/>
+      <stop offset="100%" stop-color="#DECDB8"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="rgba(41,35,33,0.16)"/>
+      <stop offset="45%" stop-color="rgba(255,255,255,0.14)"/>
+      <stop offset="100%" stop-color="rgba(41,35,33,0.12)"/>
+    </linearGradient>
+    <pattern id="weave" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 3H6M3 0V6" stroke="rgba(255,255,255,0.08)" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <!-- Architectural arch shadow -->
+  <path d="M110 800 V240 C110 130 200 70 300 70 C400 70 490 130 490 240 V800 Z" fill="rgba(41,35,33,0.045)"/>
+  <!-- Flowing saree drape silhouette -->
+  <path d="M140 160 C210 135 340 140 430 190 L470 740 C350 765 215 760 120 730 Z" fill="url(#silk)"/>
+  <path d="M140 160 C210 135 340 140 430 190 L470 740 C350 765 215 760 120 730 Z" fill="url(#weave)"/>
+  <!-- Pleat highlights -->
+  <path d="M210 210 C225 410 218 590 200 745" stroke="url(#fold)" stroke-width="26" fill="none"/>
+  <path d="M275 190 C292 400 288 595 274 752" stroke="url(#fold)" stroke-width="24" fill="none"/>
+  <path d="M342 195 C358 405 360 600 352 750" stroke="url(#fold)" stroke-width="22" fill="none"/>
+  <!-- Diagonal pallu sash -->
+  <path d="M150 165 L425 430 L452 515 L138 245 Z" fill="#CBB59B" opacity="0.88"/>
+  <path d="M150 165 L425 430" stroke="#9D7B4E" stroke-width="14" fill="none" opacity="0.9"/>
+  <path d="M146 182 L421 447" stroke="#9D7B4E" stroke-width="2.5" stroke-dasharray="6 4" fill="none" opacity="0.85"/>
+  <!-- Bottom woven zari border -->
+  <path d="M120 692 C230 722 355 724 466 702 L470 740 C355 765 215 760 120 730 Z" fill="#9D7B4E" opacity="0.9"/>
+  <path d="M122 683 C232 712 355 714 464 693" stroke="#9D7B4E" stroke-width="2" fill="none"/>
+  <!-- Subtle atelier caption -->
+  <text x="44" y="56" font-family="Georgia, serif" font-size="18" fill="#292321" opacity="0.58">Madhya Sand Chanderi</text>
+  <text x="44" y="78" font-family="sans-serif" font-size="11" letter-spacing="2" fill="#292321" opacity="0.42">REPLACEABLE EDITORIAL PHOTO</text>
+</svg>

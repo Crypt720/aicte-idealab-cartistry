@@ -29,52 +29,51 @@ To transform traditional saree shopping into an immersive digital experience whe
 
 ## 🎯 Key Features
 
-- 👗 **Virtual Try-On:** Experience sarees virtually using Augmented Reality.
-- 🧠 **AI-Powered Recommendations:** Discover sarees based on individual preferences and styles.
-- 🛒 **Smart E-Commerce:** Browse collections, explore products, and enjoy a seamless shopping experience.
-- 🏪 **Digital Storefront:** Give traditional saree businesses an online presence with their own digital catalogue.
-- 🎨 **Interactive Visualization:** Explore saree designs, colours, patterns, and details.
+- 👗 **Virtual Try-On:** Experience sarees virtually using Augmented Reality (`@mediapipe/tasks-vision` Pose Landmarker).
+- 🧠 **AI-Powered Pose Alignment:** Tracks shoulders and hips on live camera or uploaded photos to position the drape accurately.
+- 🛒 **Smart Editorial E-Commerce:** Browse curated collections, filter by fabric/occasion/region/colour, and inspect macro weaves.
+- 🏪 **Direct Shopkeeper Enquiry:** Send exact saree + customizer specifications and estimated pricing straight to the shopkeeper.
+- 🎨 **Interactive 2D Customizer:** Customize fabric, colour, border, work, pallu, and blouse with live layered preview and instant price estimation.
 - 📱 **Responsive Experience:** Shop seamlessly across desktop, tablet, and mobile devices.
-
-> 🚧 Features are part of the project's development roadmap and will be implemented progressively.
 
 ## 🛠️ Tech Stack
 
 We're building Cartistry using modern web technologies combined with AI and AR capabilities.
 
 ### 🌐 Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind" />
-</p>
-
-- React.js
-- JavaScript
-- HTML5 & CSS3
-- Tailwind CSS
+- React.js + Vite
+- JavaScript, HTML5 & CSS3 (Custom editorial luxury design system)
+- MediaPipe Pose (`@mediapipe/tasks-vision`)
 
 ### ⚙️ Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
-</p>
-
 - Node.js
 - Express.js
-- MongoDB
-- REST APIs
-
-### 🤖 AI & AR Technologies
-
-- Artificial Intelligence for personalized recommendations and intelligent shopping assistance.
-- Augmented Reality for immersive product visualization and virtual try-on experiences.
-- Computer Vision for image-based interaction and visual understanding.
+- MongoDB (Mongoose) with in-memory catalog fallback
+- REST APIs (`/api/sarees`, `/api/customizer/options`, `/api/enquiries`)
 
 ### 🔧 Development Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-</p>
-
 - Git & GitHub
 - Visual Studio Code
 - Postman
 
-##
+---
+
+## 📦 Project Structure & Quick Start
+
+- `client/` — React + Vite frontend (`Instrument Serif` + `Manrope`, glassmorphic editorial UI, 2D layered customizer, `@mediapipe/tasks-vision` AR try-on)
+- `server/` — Node.js + Express + Mongoose REST API (`/api/sarees`, `/api/customizer/options`, `/api/enquiries`)
+
+1. Install dependencies:
+   ```bash
+   npm run install:all
+   ```
+2. Configure `server/.env` from `server/.env.example` (`MONGODB_URI` optional—the API automatically falls back to the in-memory catalog if MongoDB is not running locally).
+3. Start backend and frontend in separate terminals:
+   ```bash
+   npm run dev:server
+   npm run dev:client
+   ```
+4. Optional manual database seed:
+   ```bash
+   npm run seed
+   ```

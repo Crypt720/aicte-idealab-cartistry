@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="d_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EFE8DC"/>
+      <stop offset="100%" stop-color="#DACBB5"/>
+    </linearGradient>
+    <pattern id="slub" width="16" height="16" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="4" x2="16" y2="4" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <line x1="0" y1="11" x2="16" y2="11" stroke="rgba(41,35,33,0.08)" stroke-width="0.8"/>
+      <line x1="6" y1="0" x2="6" y2="16" stroke="rgba(255,255,255,0.06)" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="800" fill="url(#d_bg)"/>
+  <rect width="600" height="800" fill="url(#slub)"/>
+  <!-- Diagonal macro fold -->
+  <path d="M-40 520 Q 280 410 640 560 L640 820 L-40 820 Z" fill="rgba(41,35,33,0.08)"/>
+  <!-- Zari border band -->
+  <rect x="0" y="540" width="600" height="120" fill="#B99A69" opacity="0.85"/>
+  <line x1="0" y1="528" x2="600" y2="528" stroke="#B99A69" stroke-width="3"/>
+  <line x1="0" y1="672" x2="600" y2="672" stroke="#B99A69" stroke-width="3"/>
+  <g stroke="rgba(248,245,239,0.55)" stroke-width="1.4" fill="none">
+    <path d="M0 572 L30 554 L60 572 L90 554 L120 572 L150 554 L180 572 L210 554 L240 572 L270 554 L300 572 L330 554 L360 572 L390 554 L420 572 L450 554 L480 572 L510 554 L540 572 L570 554 L600 572"/>
+    <path d="M0 630 L30 648 L60 630 L90 648 L120 630 L150 648 L180 630 L210 648 L240 630 L270 648 L300 630 L330 648 L360 630 L390 648 L420 630 L450 648 L480 630 L510 648 L540 630 L570 648 L600 630"/>
+  </g>
+  <!-- Scattered woven butis -->
+  <g fill="#B99A69" opacity="0.72">
+    <circle cx="120" cy="180" r="6"/><circle cx="300" cy="140" r="6"/><circle cx="480" cy="200" r="6"/>
+    <circle cx="210" cy="310" r="6"/><circle cx="390" cy="330" r="6"/><circle cx="140" cy="430" r="6"/><circle cx="460" cy="440" r="6"/>
+  </g>
+  <text x="40" y="56" font-family="Georgia, serif" font-size="18" fill="#292321" opacity="0.55">Sheer Organza Pallu Study</text>
+  <text x="40" y="76" font-family="sans-serif" font-size="11" letter-spacing="2" fill="#292321" opacity="0.4">MACRO WEAVE PLACEHOLDER</text>
+</svg>

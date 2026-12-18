@@ -1,0 +1,292 @@
+/* ==========================================================================
+   Cartistry Phase 3 Styles — Product Detail & 2D Customizer
+   ========================================================================== */
+
+/* ---------- Product Detail ---------- */
+.product-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+}
+
+@media (min-width: 960px) {
+  .product-detail-grid {
+    grid-template-columns: 1.05fr 0.95fr;
+  }
+}
+
+.gallery-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .gallery-shell {
+    flex-direction: row-reverse;
+    align-items: flex-start;
+  }
+}
+
+.gallery-main-frame {
+  position: relative;
+  flex: 1;
+  aspect-ratio: 3 / 4;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-hairline);
+  background: var(--color-sand);
+  cursor: zoom-in;
+}
+
+.gallery-main-frame.is-zoomed {
+  cursor: zoom-out;
+}
+
+.gallery-main-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transition: transform 520ms var(--ease-editorial), opacity 300ms ease;
+}
+
+.gallery-main-frame.is-zoomed .gallery-main-img {
+  transform: scale(1.45);
+}
+
+.gallery-thumbs {
+  display: flex;
+  flex-direction: row;
+  gap: 0.75rem;
+  overflow-x: auto;
+}
+
+@media (min-width: 640px) {
+  .gallery-thumbs {
+    flex-direction: column;
+    width: 84px;
+    flex-shrink: 0;
+  }
+}
+
+.gallery-thumb-btn {
+  width: 74px;
+  aspect-ratio: 3 / 4;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1.5px solid var(--border-hairline);
+  background: var(--color-sand);
+  padding: 0;
+  cursor: pointer;
+  opacity: 0.68;
+  transition: opacity 200ms ease, border-color 200ms ease, transform 200ms var(--ease-spring);
+  flex-shrink: 0;
+}
+
+.gallery-thumb-btn:hover {
+  opacity: 0.95;
+  transform: translateY(-2px);
+}
+
+.gallery-thumb-btn.is-active {
+  opacity: 1;
+  border-color: var(--color-wine);
+  box-shadow: 0 0 0 2px rgba(107, 36, 56, 0.16);
+}
+
+.gallery-thumb-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-info-sticky {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+@media (min-width: 960px) {
+  .product-info-sticky {
+    position: sticky;
+    top: calc(var(--header-height) + 1.5rem);
+  }
+}
+
+.product-spec-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  padding-block: 1.25rem;
+  border-top: 1px solid var(--border-hairline);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.product-spec-label {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.product-spec-value {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  margin-top: 0.15rem;
+}
+
+/* ---------- 2D Customizer ---------- */
+.customizer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(1.75rem, 4vw, 3.5rem);
+  align-items: start;
+}
+
+@media (min-width: 980px) {
+  .customizer-grid {
+    grid-template-columns: 0.95fr 1.05fr;
+  }
+}
+
+.customizer-preview-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+@media (min-width: 980px) {
+  .customizer-preview-col {
+    position: sticky;
+    top: calc(var(--header-height) + 1.5rem);
+  }
+}
+
+.preview-2d-frame {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-hairline);
+  background: var(--color-ivory-warm);
+  box-shadow: var(--shadow-glass);
+}
+
+.preview-2d-stage {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  max-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.preview-2d-svg {
+  width: 100%;
+  height: 100%;
+  transition: all 420ms var(--ease-editorial);
+}
+
+.preview-2d-toolbar {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  right: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  pointer-events: none;
+}
+
+.preview-2d-toolbar > * {
+  pointer-events: auto;
+}
+
+.customizer-layer-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.customizer-options-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 0.85rem;
+}
+
+.custom-option-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 1rem 1.1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-hairline);
+  background: rgba(248, 245, 239, 0.78);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    transform 220ms var(--ease-spring),
+    border-color 220ms ease,
+    background-color 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.custom-option-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-gold);
+  box-shadow: var(--shadow-subtle);
+}
+
+.custom-option-card.is-selected {
+  border-color: var(--color-wine);
+  background: rgba(107, 36, 56, 0.06);
+  box-shadow: 0 0 0 1px var(--color-wine);
+}
+
+.swatch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 0.85rem;
+}
+
+.swatch-card {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-hairline);
+  background: rgba(248, 245, 239, 0.8);
+  cursor: pointer;
+  text-align: left;
+  transition: transform 220ms var(--ease-spring), border-color 200ms ease;
+}
+
+.swatch-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-gold);
+}
+
+.swatch-card.is-selected {
+  border-color: var(--color-wine);
+  box-shadow: 0 0 0 1px var(--color-wine);
+  background: rgba(107, 36, 56, 0.06);
+}
+
+.swatch-circle {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid rgba(41, 35, 33, 0.22);
+  flex-shrink: 0;
+}
+
+.price-breakdown-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  padding-block: 0.28rem;
+}

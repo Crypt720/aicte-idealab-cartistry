@@ -1,0 +1,87 @@
+/* ==========================================================================
+   Cartistry Design System Tokens
+   Contemporary Indian Luxury = Editorial Minimalism + Organic Modernism
+   ========================================================================== */
+
+:root {
+  /* Core Brand Palette (strict adherence) */
+  --color-ivory: #F8F5EF;        /* Primary background */
+  --color-sand: #DED2C2;         /* Secondary surfaces & cards */
+  --color-ivory-warm: #F2ECE1;   /* Subtle intermediate surface */
+  --color-wine: #6B2438;         /* Brand accent & primary CTAs */
+  --color-wine-deep: #541B2B;    /* Hover / pressed wine */
+  --color-espresso: #292321;     /* Primary text */
+  --color-gold: #B99A69;         /* Subtle decorative accent only */
+
+  /* Semantic Text & Border Tokens */
+  --text-primary: #292321;
+  --text-secondary: rgba(41, 35, 33, 0.72);
+  --text-muted: rgba(41, 35, 33, 0.50);
+  --text-on-wine: #F8F5EF;
+
+  --border-hairline: rgba(41, 35, 33, 0.10);
+  --border-strong: rgba(41, 35, 33, 0.22);
+  --border-gold: rgba(185, 154, 105, 0.42);
+  --border-wine: rgba(107, 36, 56, 0.30);
+
+  /* Glassmorphism Surfaces */
+  --glass-ivory: rgba(248, 245, 239, 0.74);
+  --glass-ivory-strong: rgba(248, 245, 239, 0.88);
+  --glass-sand: rgba(222, 210, 194, 0.56);
+  --glass-espresso: rgba(41, 35, 33, 0.78);
+  --glass-border: rgba(255, 255, 255, 0.58);
+  --glass-blur: blur(18px) saturate(135%);
+  --glass-blur-heavy: blur(26px) saturate(145%);
+
+  /* Elevation & Shadows */
+  --shadow-subtle: 0 4px 20px -6px rgba(41, 35, 33, 0.08);
+  --shadow-glass: 0 16px 44px -14px rgba(41, 35, 33, 0.14);
+  --shadow-wine: 0 10px 26px -8px rgba(107, 36, 56, 0.34);
+  --shadow-wine-hover: 0 14px 32px -8px rgba(107, 36, 56, 0.44);
+
+  /* Typography */
+  --font-display: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-ui: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Fluid Type Scale */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-md: 1.125rem;     /* 18px */
+  --text-lg: 1.375rem;     /* 22px */
+  --text-xl: clamp(1.65rem, 2.4vw, 2.15rem);
+  --text-2xl: clamp(2.2rem, 3.6vw, 3.25rem);
+  --text-3xl: clamp(2.8rem, 5.4vw, 4.75rem);
+  --text-hero: clamp(3.1rem, 6.5vw, 5.75rem);
+
+  /* Spacing & Layout */
+  --container-max: 1380px;
+  --container-narrow: 1040px;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --header-height: 76px;
+
+  /* Restrained Radii */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  /* Motion Curves */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-silk: cubic-bezier(0.4, 0, 0.2, 1);
+
+  --dur-fast: 180ms;
+  --dur-base: 320ms;
+  --dur-slow: 600ms;
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-overlay: 20;
+  --z-header: 40;
+  --z-drawer: 60;
+  --z-modal: 80;
+  --z-toast: 100;
+}

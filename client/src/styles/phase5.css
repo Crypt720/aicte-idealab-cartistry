@@ -1,0 +1,146 @@
+/* ==========================================================================
+   Cartistry Phase 5 Styles — MediaPipe AI Pose AR Try-On
+   ========================================================================== */
+
+.tryon-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(1.5rem, 3.5vw, 2.75rem);
+  align-items: start;
+}
+
+@media (min-width: 980px) {
+  .tryon-grid {
+    grid-template-columns: 1.12fr 0.88fr;
+  }
+}
+
+.tryon-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  max-height: 680px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-hairline);
+  background: var(--color-sand);
+  box-shadow: var(--shadow-glass);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tryon-video,
+.tryon-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tryon-video.is-mirrored {
+  transform: scaleX(-1);
+}
+
+.tryon-overlay-top {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  right: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.tryon-overlay-top > * {
+  pointer-events: auto;
+}
+
+.tryon-overlay-bottom {
+  position: absolute;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  z-index: 4;
+}
+
+.tryon-saree-strip {
+  display: flex;
+  gap: 0.75rem;
+  overflow-x: auto;
+  padding-bottom: 0.35rem;
+}
+
+.tryon-saree-chip {
+  flex: 0 0 auto;
+  width: 120px;
+  padding: 0.45rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-hairline);
+  background: rgba(248, 245, 239, 0.8);
+  cursor: pointer;
+  text-align: left;
+  transition: transform 200ms var(--ease-spring), border-color 200ms ease;
+}
+
+.tryon-saree-chip:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-gold);
+}
+
+.tryon-saree-chip.is-selected {
+  border-color: var(--color-wine);
+  box-shadow: 0 0 0 1px var(--color-wine);
+  background: rgba(107, 36, 56, 0.06);
+}
+
+.tryon-saree-chip-thumb {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--color-sand);
+}
+
+.tryon-saree-chip-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.tryon-range {
+  width: 100%;
+  accent-color: var(--color-wine);
+  cursor: pointer;
+}
+
+.tryon-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  position: relative;
+}
+
+.tryon-status-dot.is-live {
+  background: var(--color-wine);
+}
+
+.tryon-status-dot.is-live::after {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  border: 1px solid var(--color-wine);
+  animation: pulseRing 1.6s ease-out infinite;
+}
